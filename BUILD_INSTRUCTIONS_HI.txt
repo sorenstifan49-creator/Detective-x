@@ -1,0 +1,25 @@
+DETECTIVE X — Android APK Build Instructions
+
+यह Android Studio project है। इसमें मौजूदा Hindi + English Detective X web app को Android WebView के अंदर चलाया जाता है।
+
+जरूरी चीजें:
+- Computer पर Android Studio (official): https://developer.android.com/studio
+- Android Studio Setup Wizard में Android SDK Platform 35 और Android SDK Build-Tools install करें।
+
+APK बनाने के कदम:
+1. ZIP extract करें।
+2. Android Studio खोलें → Open → extracted 'DetectiveXAndroid' folder चुनें।
+3. Gradle Sync पूरा होने दें। जरूरत पड़ने पर Android Studio द्वारा सुझाए गए SDK components install करें।
+4. Build → Build Bundle(s) / APK(s) → Build APK(s) चुनें।
+5. Build पूरा होने पर नीचे दिखने वाले 'locate' लिंक से APK खोलें। सामान्य debug APK path:
+   app/build/outputs/apk/debug/app-debug.apk
+6. APK को USB या अपने निजी file-transfer तरीके से Android फोन में भेजें और install करें। फोन में केवल तभी 'Install unknown apps' अनुमति दें जब आपने APK अपने कंप्यूटर पर खुद बनाया हो और स्रोत पर भरोसा हो।
+
+महत्वपूर्ण:
+- यह project source है, पहले से compiled APK नहीं। इस environment में Android SDK/Gradle build उपलब्ध नहीं था, इसलिए APK compile नहीं किया गया।
+- App के मौजूदा cases और progress local device पर चलते/सेव होते हैं। Online indicator इंटरनेट की उपलब्धता दिखाता है; cloud login, multiplayer और cloud sync के लिए अलग backend अभी नहीं है।
+- Package ID: com.detectivex.casefiles
+
+
+PREMIUM STATUS:
+App mein Free + Paid Premium plans ka screen add hai. Free cases chalenge. Premium button abhi sirf setup-required message dikhata hai; asli payment nahi leta. Real payment ke liye Google Play Billing, product ID/price aur secure purchase verification backend configure karna hoga.
